@@ -574,6 +574,12 @@ linear-gradient(100deg,rgba(75,6,8,.8) 0%,rgba(115,0,0,.9) 45%,rgba(85,5,8,.75) 
 .ctx-g .phone{flex:0 0 auto;width:min(270px,72vw);scroll-snap-align:center}
 .ctx-g .phone:first-child{margin-left:auto}.ctx-g .phone:last-child{margin-right:auto}
 .ctx-g .phone:nth-child(2){margin-top:0}
+/* ctx scrollbar: thin visible bar for desktop */
+.ctx-g{scrollbar-width:thin!important;scrollbar-color:rgba(217,255,63,.7) rgba(255,255,255,.08)!important;padding-bottom:18px!important}
+.ctx-g::-webkit-scrollbar{display:block!important;height:8px}
+.ctx-g::-webkit-scrollbar-track{background:rgba(255,255,255,.08);border-radius:8px}
+.ctx-g::-webkit-scrollbar-thumb{background:rgba(217,255,63,.7);border-radius:8px}
+.ctx-g::-webkit-scrollbar-thumb:hover{background:rgba(217,255,63,.95)}
 
 /* v12 */
 .lng-w{position:relative;display:flex}
