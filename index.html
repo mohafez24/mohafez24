@@ -721,7 +721,7 @@ var ICON={b:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="
 l:'<svg viewBox="0 0 24 24"><path d="M12 2.8l7.5 2.7v6.2c0 4.6-3 8.2-7.5 9.9-4.5-1.7-7.5-5.3-7.5-9.9V5.5z"/><path d="M12 8l1.5 3 3.3.4-2.4 2.3.6 3.3-3-1.6-3 1.6.6-3.3-2.4-2.3 3.3-.4z"/></svg>',
 i:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><circle cx="17" cy="7" r="4"/><path d="M3 21l4-8 4 8zM14 14h7v7h-7z"/></svg>'};
 var WD=[['01','b','Football graphics','Matchday posters, signing announcements and player art for football clubs and fan pages.'],['02','l','Graduation logos','A crest and a mark for every batch, made to be worn on jackets and remembered.'],['03','i','Visual identities','Colors, type and layout built into one clear, consistent system for a brand.']];
-function wdHtml(){return '<div class="section-head" style="margin-top:0"><div><p class="label">Services</p><h2>What I do</h2></div><span class="section-meta">Design · 4+ years</span></div><div class="wd-grid">'+WD.map(function(w,k){return '<article class="wd-card" style="--d:'+(k*.1)+'s"><span class="wd-no">'+w[0]+'</span>'+ICON[w[1]]+'<h3>'+w[2]+'</h3><p>'+w[3]+'</p></article>'}).join('')+'</div><div class="xp"><div class="xp-n"><strong>4+</strong><span>Years of experience</span></div><p class="xp-t">More than four years working in graphic design, from football graphics to full visual identities. Hands-on with the Adobe tools behind every piece.</p><div class="tools"><div class="tool ps"><b>Ps</b>Photoshop</div><div class="tool ai"><b>Ai</b>Illustrator</div></div></div>'}
+function wdHtml(){return '<div class="section-head" style="margin-top:0"><div><p class="label">Services​</p><h2>My skills</h2></div><span class="section-meta">Design · 4+ years</span></div><div class="wd-grid">'+WD.map(function(w,k){return '<article class="wd-card" style="--d:'+(k*.1)+'s"><span class="wd-no">'+w[0]+'</span>'+ICON[w[1]]+'<h3>'+w[2]+'</h3><p>'+w[3]+'</p></article>'}).join('')+'</div><div class="xp"><div class="xp-n"><strong>4+</strong><span>Years of experience</span></div><p class="xp-t">More than four years working in graphic design, from football graphics to full visual identities. Hands-on with the Adobe tools behind every piece.</p><div class="tools"><div class="tool ps"><b>Ps</b>Photoshop</div><div class="tool ai"><b>Ai</b>Illustrator</div></div></div>'}
 function enhance(){
   var hd=app.querySelector('.site-head');
   if(hd&&!hd.querySelector('.hr')){var hn=hd.querySelector('.head-note'),hr=document.createElement('div');hr.className='hr';
@@ -784,9 +784,9 @@ function ext(){
     var row=P.map(function(c){return '<span>'+esc(c.name)+'</span>'}).join(''),mq=document.createElement('div');
     mq.className='mq';mq.setAttribute('aria-hidden','true');mq.innerHTML='<div class="mq-t">'+row+row+'</div>';ab.parentNode.insertBefore(mq,ab);
     var lt=latestSec();if(lt)ab.parentNode.insertBefore(lt,ab);
-    wd.parentNode.insertBefore(sec('hw','process',hd2('Process','How I work','From brief to delivery')+'<div class="hw-g">'+HW.map(function(w,k){return '<div class="hw-i" style="--d:'+k*.1+'s"><b>'+w[0]+'</b><h3>'+w[1]+'</h3><p>'+w[2]+'</p></div>'}).join('')+'</div>'),wd.nextSibling);
+    wd.parentNode.insertBefore(sec('hw','process',hd2('Process','From idea to delivery, step by step','From brief to delivery')+'<div class="hw-g">'+HW.map(function(w,k){return '<div class="hw-i" style="--d:'+k*.1+'s"><b>'+w[0]+'</b><h3>'+w[1]+'</h3><p>'+w[2]+'</p></div>'}).join('')+'</div>'),wd.nextSibling);
     var ch=CX.map(function(x,k){var c=x.n?{name:x.n,logo:x.l}:(P.filter(function(q){return q.slug===x.s})[0]||{name:'',logo:''});return '<a class="phone" href="'+(x.h||'#/client/'+x.s)+'"'+(x.h?' data-go="social"':'')+' style="--d:'+k*.12+'s"><span class="ph-in"><span class="ig-h"><img src="'+c.logo+'" alt=""><b>'+esc(c.name)+'</b></span><img class="ig-i" src="'+IMG[x.p]+'" alt="'+esc(x.c)+'"><span class="ig-a">'+IGI+'</span><span class="ig-c"><b>'+esc(c.name)+'</b>'+esc(x.c)+'</span></span></a>'}).join('');
-    ab.parentNode.insertBefore(sec('ctx','context',hd2('Posters in the feed','In context','Swipe to browse')+'<div class="ctx-g">'+ch+'</div>'),ab);
+    ab.parentNode.insertBefore(sec('ctx','context',hd2('Seen in the feed','Through their eyes','Swipe to browse')+'<div class="ctx-g">'+ch+'</div>'),ab);
     mo.parentNode.insertBefore(sec('fb','feedback',hd2('Kind words','Client feedback','In their own words')+'<div class="fb-g">'+FB.map(function(f,k){return '<figure class="fb-c" style="--d:'+k*.1+'s"><img src="'+IMG[f[0]]+'" alt="Client feedback: '+f[1]+'"><figcaption><b>'+f[1]+'</b>'+f[2]+'</figcaption></figure>'}).join('')+'</div>'),mo);
     var eb=app.querySelector('.eyebrow');
     if(eb&&!eb.querySelector('.rot')){eb.insertAdjacentHTML('beforeend',' · <span class="rot"></span>');var rt=eb.querySelector('.rot'),W=['Football graphics','Graduation logos','Visual identities'],wi=0;
@@ -808,17 +808,17 @@ var DA={'About':'عني','Services':'الخدمات','Work':'الأعمال','Co
 'Graphic designer · Egypt':'مصمم جرافيك · مصر','Football graphics':'جرافيكس كرة القدم','Graduation logos':'لوجوهات التخرج','Visual identities':'هويات بصرية',
 'Somewhere between a medical student’s curiosity and a designer’s eye for detail, I bring ideas to life in my own way.':'ما بين فضول طالب الطب واهتمام المصمم بأدق التفاصيل، بحب أعبّر عن الأفكار بطريقتي.',
 'Explore selected work':'استكشف أعمالي','Get in touch ↗':'تواصل معي ↗',
-'Posters in the feed':'بوسترات على الفيد','In context':'في سياقها','Swipe to browse':'اسحب للتصفح',
+'Seen in the feed':'على الفيد','Through their eyes':'بأعين الجمهور','Swipe to browse':'اسحب للتصفح',
 'A little about me':'نبذة عني','Design with a point of view.':'تصميم له وجهة نظر.',
 'I’m Muhammad, a graphic designer from Egypt with a focus on football graphics, graduation logos and visual identities. Alongside design, I study medicine. I’m interested in the way strong concepts, clear systems and thoughtful details can turn a brief into a memorable visual experience.':'أنا محمد، مصمم جرافيك من مصر، متخصص في جرافيكس كرة القدم ولوجوهات التخرج والهويات البصرية. وبجانب التصميم أدرس الطب. يهمني كيف يمكن لفكرة قوية ونظام واضح وتفاصيل مدروسة أن تحوّل أي بريف إلى تجربة بصرية لا تُنسى.',
 'Past clients in 4 countries: Egypt, Qatar, Libya, Saudi Arabia':'عملاء سابقين في 4 دول مختلفة: مصر، قطر، ليبيا، السعودية','Visual pieces':'عمل بصري','Creative fields':'مجالات إبداعية',
-'What I do':'ماذا أفعل','Design · 4+ years':'تصميم · +4 سنوات',
+'Services​':'خدمات','My skills':'مهاراتي','Design · 4+ years':'تصميم · +4 سنوات',
 'Matchday posters, signing announcements and player art for football clubs and fan pages.':'بوسترات المباريات وإعلانات التعاقدات وتصاميم اللاعبين للأندية وصفحات المشجعين.',
 'A crest and a mark for every batch, made to be worn on jackets and remembered.':'شعار لكل دفعة، يُلبس على الجاكيتات ويبقى في الذاكرة.',
 'Colors, type and layout built into one clear, consistent system for a brand.':'ألوان وخطوط وتخطيط تجتمع في نظام واحد واضح ومتسق للبراند.',
 'Years of experience':'سنوات خبرة',
 'More than four years working in graphic design, from football graphics to full visual identities. Hands-on with the Adobe tools behind every piece.':'أكثر من أربع سنوات في التصميم الجرافيكي، من جرافيكس كرة القدم حتى الهويات البصرية الكاملة. وخبرة عملية في أدوات أدوبي التي تقف وراء كل عمل.',
-'Process':'طريقة العمل','How I work':'كيف أعمل','From brief to delivery':'من البريف حتى التسليم',
+'Process':'طريقة العمل','From idea to delivery, step by step':'من الفكرة للتسليم خطوة بخطوة','From brief to delivery':'من البريف حتى التسليم',
 'Brief':'البريف','You share the idea, the audience and any references.':'تشاركني الفكرة والجمهور وأي مراجع.',
 'Concept':'الفكرة','I explore directions and develop the strongest one.':'أستكشف عدة اتجاهات وأطوّر الأقوى.',
 'Revisions':'التعديلات','We refine together until it feels exactly right.':'نحسّن معًا حتى نصل للشكل المناسب تمامًا.',
